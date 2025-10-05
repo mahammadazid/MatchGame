@@ -1,0 +1,11 @@
+.tabBtn {
+  background-color: transparent;
+  outline: none;
+  border: none;
+  color: white;
+}
+.focus{
+  color: #fec653;
+  text-decoration: underline;
+  text-decoration-color: #fec653;
+}

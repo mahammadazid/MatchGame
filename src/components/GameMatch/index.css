@@ -1,0 +1,80 @@
+.headerbg {
+  background-color: #2c0e3a;
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.logo {
+  width: 150px;
+}
+.timerContainer {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: white;
+}
+.timerimg {
+  height: 20px;
+  margin-right: 5px;
+}
+.timer {
+  color: #fec653;
+}
+.scoreSpan {
+  color: #fec653;
+  font-size: 18px;
+  margin-top: 2px;
+}
+.score {
+  margin-right: 15px;
+}
+.bg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-bg.png');
+  min-height: 100vh;
+  background-size: cover;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+}
+ul {
+  list-style-type: none;
+}
+.tabContainer {
+  display: flex;
+  flex-direction: row;
+}
+button {
+  cursor: pointer;
+}
+.imagesListContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 700px;
+}
+.makeNone {
+  display: none;
+}
+.match {
+  width: 600px;
+}
+.thumbNailContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 50px;
+}
+.tabContainerMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 12px;
+}
+.imagesListContainerMain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: 70px;
+}

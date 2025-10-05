@@ -1,0 +1,39 @@
+.scoreKardBg {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/match-game-score-card-lg-bg.png');
+  width: 700px;
+  height: 700px;
+  background-size: cover;
+  padding: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.trophy {
+  width: 300px;
+}
+.play-again-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: #cf60c8;
+  border-width: 0px;
+  color: white;
+  cursor: pointer;
+}
+.score-display {
+  color: white;
+  font-size: 30px;
+  text-align: center;
+}
+.yourScore {
+  color: white;
+  font-size: 20px;
+}
+.scoreCard{
+  display: flex;
+  flex-direction: column;
+  align-items:center ;
+}

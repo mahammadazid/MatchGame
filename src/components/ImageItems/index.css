@@ -1,0 +1,11 @@
+.matchImage {
+  width: 100px;
+  margin-right: 15px;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+.imageButtons {
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
